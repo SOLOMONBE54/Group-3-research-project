@@ -8,17 +8,17 @@
 
 ## 1. Purpose and scope
 
-This document merges two sources on access to dormitory allocation information at Addis Ababa University (AAU): a questionnaire completed by 15 students and semi-structured interviews with two accommodation proctors. It presents the student results, sets the proctors’ accounts beside them, and identifies where the two agree, where one adds to the other, and where gaps remain. The results describe these participants only and should not be treated as representative of all AAU students or staff.
+How do students at Addis Ababa University (AAU) find out about their dorm allocation, and where does that go wrong? To look at this, we bring together a questionnaire answered by 15 students and interviews with two accommodation proctors. Some of their points match. Others only show up on one side. Neither group is large enough to speak for all AAU students or staff.
 
-The questionnaire contained 17 questions. Questions 1–5 covered respondent background and dormitory application status; Questions 6–15 addressed information sources, access, clarity, communication, and satisfaction; Questions 16–17 invited written experiences and suggestions. The interviews covered five areas: proctors’ roles; how room allocation information is obtained and conveyed; issues students face; how missing, late or incorrect information is handled; and possible improvements.
+Our questionnaire had 17 questions. The first five asked about the student and their dorm application. Questions 6 to 15 covered where students get information, how easy and clear it is, how the university communicates and how satisfied they are. The last two let students write about their experiences and suggest changes. We asked the proctors about their roles, how they get and pass on room information, what problems students run into, what happens when information is late or wrong, and what could be better.
 
 ## 2. Data sources and analysis approach
 
-Closed-ended responses are summarized using frequencies and percentages. For single-response questions, percentages use 15 respondents as the denominator. Questions that allowed multiple selections are also reported against 15 respondents; therefore, their percentages can add up to more than 100%. No inferential statistical tests were conducted.
+We report the closed questions as counts and percentages out of 15. Where students could pick more than one answer, the percentages can add up to more than 100%. We did not run any statistical tests.
 
-The interviews were conducted in Amharic and are analysed here from the English summary of the responses. They were grouped by interview question and theme, then compared with the questionnaire results. Student and proctor perspectives are reported separately before being brought together in Section 7. With only two interviews, no counts or percentages are calculated for proctors.
+The proctor interviews were in Amharic, and we worked from an English summary of them. We grouped their answers by topic and then set them next to the student results. Sections 4 and 5 keep the two sides apart, and Section 7 brings them together. Two interviews are too few to count or turn into percentages.
 
-The open-ended responses are summarized thematically using the preliminary synthesis available to the research team. The exact response text and a completed respondent-by-respondent coding sheet were not available for this document. Consequently, the qualitative themes below are not assigned frequency counts and should be checked against the original responses before the final report is submitted.
+For the written answers, we relied on a preliminary summary of themes. We did not have the exact wording or a sheet coding each response, so we give no counts for these themes. They still need to be checked against the original answers before final submission.
 
 | Source                     | Participants             | Data type                       | Contribution                                                                 |
 |----------------------------|--------------------------|---------------------------------|------------------------------------------------------------------------------|
@@ -27,7 +27,7 @@ The open-ended responses are summarized thematically using the preliminary synth
 
 ## 3. Participant profile
 
-The student respondent group was concentrated in the 4 Killo campus and among third-year students. Eight respondents reported their permanent residence as outside Addis Ababa, while seven reported Addis Ababa.
+Most of the students who answered were from the 4 Killo campus, and most were in third year. Eight live permanently outside Addis Ababa and seven live in the city.
 
 ### Year of study
 
@@ -86,7 +86,7 @@ Multiple selections were allowed; percentages are based on 15 respondents and ma
 | Student Affairs office           | 2         | 13.3%      |
 | Student representatives          | 1         | 6.7%       |
 
-The AAU official website was the most frequently selected source (9 respondents, 60.0%), followed by friends or fellow students (8, 53.3%) and social media or student groups (6, 40.0%). Respondents therefore reported using both official and informal channels. These figures do not support describing informal channels as the main source overall.
+The AAU website came first, picked by 9 students (60.0%). Friends or classmates followed with 8 (53.3%), then social media or student groups with 6 (40.0%). So students use both official and unofficial channels. We cannot say from this that unofficial ones are the main source.
 
 ### 4.2 Ease of accessing information
 
@@ -98,7 +98,7 @@ The AAU official website was the most frequently selected source (9 respondents,
 | Easy           | 1         | 6.7%       |
 | Very easy      | 1         | 6.7%       |
 
-Seven respondents (46.7%) selected either difficult or very difficult. Six (40.0%) were neutral, while two (13.3%) selected easy or very easy. The largest single response category was neutral.
+Nearly half (7 students, 46.7%) found the information difficult or very difficult to access. Six (40.0%) were neutral, which was the biggest single group. Only two (13.3%) found it easy or very easy.
 
 ### 4.3 Clarity of information
 
@@ -109,7 +109,7 @@ Seven respondents (46.7%) selected either difficult or very difficult. Six (40.0
 | Neutral      | 7         | 46.7%      |
 | Very clear   | 1         | 6.7%       |
 
-Seven respondents (46.7%) selected unclear or very unclear, and seven (46.7%) selected neutral. One respondent (6.7%) selected very clear. The responses indicate concerns about clarity, but they do not show that more than half of respondents rated the information as unclear.
+Seven students (46.7%) called the information unclear or very unclear, another seven (46.7%) were neutral and one (6.7%) found it very clear. Clarity is a concern, though not for more than half of the group.
 
 ### 4.4 Whether respondents experienced difficulties
 
@@ -133,21 +133,21 @@ Multiple selections were allowed; percentages are based on 15 respondents and ma
 | Limited access to official communication channels | 2         | 13.3%      |
 | Not applicable                                    | 1         | 6.7%       |
 
-The three most frequently selected specific difficulties were information not being available on time, difficulty knowing where to find information, and delayed responses from responsible offices. Each was selected by 8 respondents (53.3%). Incomplete or unclear information was selected by 7 (46.7%), while conflicting information from different sources was selected by 5 (33.3%).
+Three problems tied for first place, each picked by 8 students (53.3%): information arriving late, not knowing where to look, and slow replies from offices. Incomplete or unclear information came next with 7 (46.7%), then conflicting information with 5 (33.3%).
 
 ### 4.6 Proctor perspective: how allocations are obtained and confirmed
 
-Both proctors described a move from paper-based methods towards an online allocation system. The female proctor said allocations in the current cycle are created online and confirmed by proctors when students arrive. The male proctor said students arrive with pre-populated allocation information (online in the current cycle, paper forms in the previous year), after which proctors check it, confirm or allocate rooms and beds (for example in a block such as Saba), and monitor who has been allocated a room. The interview analysis notes that the online system improves communication and monitoring between proctors and university officials. It does not establish that students can use it to follow their own status.
+The proctors said allocation has been moving from paper to an online system. According to the female proctor, this year’s allocations are made online and proctors confirm them when students arrive. The male proctor explained that students come with their allocation already filled in (online this year, on paper forms last year). Proctors check it, confirm or assign a room and bed, for example in a block such as Saba, and keep track of who has one. The online system helps proctors and university officials communicate and monitor allocations. Nothing in the interviews shows that students can use it to check their own status.
 
 ### 4.7 Proctor perspective: problems students face
 
-- **Room and bed mismatch (both proctors):** Online allocations do not always match the rooms or beds actually available. Rooms may be full or hold different numbers of beds (examples given include 4–7 beds, and 4-bed versus 8-bed rooms), and some sections have fewer beds than expected. Some students are re-housed temporarily.
+- **Rooms and beds that don’t match:** Both proctors raised this. A student’s online allocation may point to a room that is full or has a different number of beds. Rooms vary (4 to 7 beds, or 4 against 8), and some sections have fewer beds than expected. Some students have to be housed somewhere else for a while.
 
-- **Arrival timing and processing:** Some out-of-town students arrive before their allocations are processed, while others arrive late or have unprocessed allocations despite being registered. Returning (nebbar) and out-of-town students often arrive at different times from fresh and local students, and ask questions when what they have heard does not match the situation on site.
+- **When students arrive:** Some students from outside town get there before their allocation has been processed. Others arrive late, or are registered but still have no processed allocation. Returning (nebbar) and out-of-town students often arrive at different times from fresh and local students. Questions come up when what students have heard is not what they find.
 
-- **Documentation:** Local students from Addis Ababa and Sheger must provide documents such as kebele identification, supporting letters and proof of academic registration. During busy periods some do not fully understand the processes.
+- **Documents:** Local students from Addis Ababa and Sheger need to bring papers such as a kebele ID, support letters and proof of registration. In busy periods, not everyone understands the process.
 
-- **Accommodation policies:** New students in particular may not understand rules on prohibited items, visitors and permission to leave.
+- **Dorm rules:** New students especially may not know what they can’t bring in, how visitors work or how to get permission to leave.
 
 ## 5. Communication and notification
 
@@ -160,7 +160,7 @@ Both proctors described a move from paper-based methods towards an online alloca
 | Often      | 1         | 6.7%       |
 | Very often | 1         | 6.7%       |
 
-Thirteen respondents (86.7%) selected rarely or sometimes, indicating that frequent updates were uncommon in this sample.
+Frequent updates were rare for this group: 13 students (86.7%) said they got them only rarely or sometimes.
 
 ### 5.2 Application/document status notification
 
@@ -170,7 +170,7 @@ Thirteen respondents (86.7%) selected rarely or sometimes, indicating that frequ
 | Yes            | 1         | 6.7%       |
 | Not applicable | 3         | 20.0%      |
 
-Eleven respondents (73.3%) reported that they did not receive a notification about their application or document status. Three (20.0%) selected not applicable, and one (6.7%) selected yes.
+Most students (11, or 73.3%) never got a notification about their application or document status. Three (20.0%) said the question did not apply to them, and only one (6.7%) got a notification.
 
 ### 5.3 Frequency of conflicting information
 
@@ -180,7 +180,7 @@ Eleven respondents (73.3%) reported that they did not receive a notification abo
 | Often     | 5         | 33.3%      |
 | Rarely    | 3         | 20.0%      |
 
-Twelve respondents (80.0%) selected sometimes or often for receiving conflicting information.
+Conflicting information is common here, with 12 students (80.0%) saying they get it sometimes or often.
 
 ### 5.4 Perceived effectiveness of communication
 
@@ -191,7 +191,7 @@ Twelve respondents (80.0%) selected sometimes or often for receiving conflicting
 | Neutral          | 3         | 20.0%      |
 | Effective        | 1         | 6.7%       |
 
-Eleven respondents (73.3%) rated communication ineffective or very ineffective.
+In total, 11 students (73.3%) rated communication as ineffective or very ineffective.
 
 ### 5.5 Satisfaction with timeliness and clarity
 
@@ -202,61 +202,61 @@ Eleven respondents (73.3%) rated communication ineffective or very ineffective.
 | Neutral           | 2         | 13.3%      |
 | Satisfied         | 1         | 6.7%       |
 
-Twelve respondents (80.0%) were dissatisfied or very dissatisfied with the timeliness and clarity of information.
+On timing and clarity, 12 students (80.0%) were dissatisfied or very dissatisfied.
 
 ### 5.6 Proctor perspective: communication with students
 
-Both proctors explain accommodation policies and advise students on what may be brought into dormitories; the female proctor said this is mainly done in person, and also mentioned campus-wide communications. Communication is concentrated at the time students move in. Neither interview describes a notification to students when their application, document or allocation status changes.
+Both proctors explain dorm rules and tell students what they can bring. The female proctor said she mostly does this face to face, and also mentioned campus-wide announcements. Most of this happens around move-in. Neither proctor mentioned telling students when the status of an application, document or allocation changes.
 
 ### 5.7 Proctor perspective: handling late, incomplete or incorrect information
 
-- **Confirm and re-house:** Proctors check which rooms and beds are free, then house students there or arrange temporary accommodation. Students may be placed on lower or ground floors when other floors are full.
+- **Finding a bed:** Proctors check what is actually free and move the student in, or arrange a temporary place. If some floors are full, students may be put on lower or ground floors.
 
-- **Refer and collaborate:** Capacity problems, continuing system mismatches and building issues are referred to building or dorm managers, Student Services, registration authorities or maintenance staff.
+- **Passing problems on:** When rooms are short, the system keeps disagreeing with reality or something in the building is broken, proctors contact building managers, Student Services, registration staff or maintenance.
 
-- **Exceptional cases:** The male proctor applies policies uniformly but uses discretion for documented or urgent circumstances, such as health needs.
+- **Special cases:** The male proctor said the rules apply to everyone, but he uses his judgement when there is an urgent or documented need, such as a health problem.
 
 ## 6. Qualitative findings
 
-Seven substantive answers were available for Question 16, which asked students to describe their experiences and challenges. Six were available for Question 17, which asked for suggestions. The student themes below reflect a preliminary summary of those answers; because the original wording and a full coding matrix were not available, they are presented without counts.
+Seven students gave a real answer to Question 16 (their experiences) and six to Question 17 (their suggestions). The themes below come from a preliminary summary, so we list them without counts.
 
 ### 6.1 Student experiences and challenges (Question 16)
 
-- Late announcements or missing deadlines: respondents described receiving information too late to act confidently or on time.
+- Announcements came late, sometimes too late to meet a deadline or act with confidence.
 
-- Conflicting information: respondents reported differences between information received from offices or other sources.
+- Offices and other sources told students different things.
 
-- Unclear responsibility: respondents were unsure which office or person was responsible for providing reliable allocation information.
+- Students did not know which office or person could give a reliable answer.
 
-- Delayed responses: respondents described difficulty obtaining timely answers from responsible staff.
+- Staff were slow to respond.
 
-- Lack of a centralized source: information was perceived as dispersed across channels rather than available in one dependable location.
+- There was no single dependable place to look.
 
 ### 6.2 Student suggestions for improvement (Question 17)
 
-- Create a centralized online source for dormitory allocation announcements and requirements.
+- Put allocation announcements and requirements in one place online.
 
-- Send notifications through SMS or email when application status or allocation information changes.
+- Text or email students when their status or allocation changes.
 
-- Use an official communication channel, such as a verified Telegram channel or university mobile platform.
+- Use an official channel, such as a verified Telegram channel or a university mobile app.
 
-- Provide online application-status tracking so students can check progress without repeatedly visiting offices.
+- Let students track their application online instead of going back to offices.
 
-- Improve the responsiveness of Student Affairs and clarify where students should direct allocation questions.
+- Get Student Affairs to reply faster and say clearly where allocation questions should go.
 
 ### 6.3 Proctor suggestions for improvement
 
-- **Accurate allocations:** Keep the online system aligned with actual room and bed capacity, with allocations processed before students arrive.
+- **Correct allocations:** Make the online system match the real number of rooms and beds, and finish allocations before students arrive.
 
-- **Early, clear information:** Tell students about allocations, required documents, allocation processes and accommodation policies clearly and, ideally, before they travel.
+- **Earlier information:** Explain allocations, documents, procedures and rules clearly, ideally before students travel.
 
-- **Co-ordination:** Strengthen co-operation and define processes among proctors, Student Services, online system staff, maintenance and university officials, especially during management changes and when handling returning and new students.
+- **Working together:** Set clear processes between proctors, Student Services, the online system staff, maintenance and university officials. This matters most when management changes and when handling both new and returning students.
 
-- **Facilities:** The male proctor also raised water supply, maintenance response and dormitory internet access, which concern living conditions as well as information.
+- **Living conditions:** The male proctor also wanted a more reliable water supply, quicker repairs and internet in the dorms.
 
 ## 7. Integrated findings
 
-The table compares the two sources theme by theme. “Agree” means both point in the same direction; “Partial” means they address related but not identical matters; “One source” means only one source provides evidence.
+Below, we compare the two sides topic by topic. “Agree” means they point the same way, “Partial” means they touch on related but different things, and “One source” means only one side gave evidence.
 
 | Theme                       | Student questionnaire                                                                            | Proctor interviews                                                                    | Relationship |
 |-----------------------------|--------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|--------------|
@@ -268,9 +268,9 @@ The table compares the two sources theme by theme. “Agree” means both point 
 | Room capacity               | Not asked directly                                                                               | Both proctors report bed shortfalls or variations                                     | One source   |
 | Improvements                | Central online source, SMS or email alerts, status tracking                                      | Accurate system, information before arrival, co-ordination                            | Agree        |
 
-The clearest agreement is that information needs to reach students earlier and be reliable. The proctors add a possible explanation for some conflicting information: allocation records that differ from actual capacity, or are processed after students arrive. The survey does not say what information conflicted, so this link is plausible but not confirmed.
+Both sides want information to arrive earlier and be reliable. The proctors also suggest why students might hear conflicting things: records don’t match the real number of beds, or allocations are processed after people arrive. We can’t confirm this, because the survey did not ask what information conflicted.
 
-The sources also differ in emphasis. Proctors focus on problems visible at move-in and on resolving them in person, whereas students report difficulty finding information, getting responses and learning their status. An online system already exists according to the proctors, yet students still ask for a central source and status tracking. This suggests checking what students can actually see in the current system.
+They also notice different things. Proctors see the problems that show up at move-in and sort them out in person. Students talk about not finding information, not getting replies and not knowing where they stand. The proctors say an online system exists, yet students are still asking for one central source and status tracking. It is worth checking what students can actually see in that system.
 
 ### Key student results
 
@@ -308,13 +308,13 @@ The sources also differ in emphasis. Proctors focus on problems visible at move-
 
 ## 9. Implications for the research questions
 
-For the first research question, on difficulties in obtaining dormitory allocation information, students report problems with timing, location, clarity, consistency, responses and status notification. Proctors support the concern about timing and add mismatches between allocations and available beds, document requirements and limited understanding of policies.
+Our first research question is about the difficulties students face in getting allocation information. Students point to timing, knowing where to look, clarity, consistency, slow replies and missing notifications. The proctors back up the timing problem and add three others: beds that don’t match allocations, document requirements and rules students don’t yet understand.
 
-For the second research question, on communication weaknesses and their possible sources, the combined evidence points to late processing of allocations, records that do not match room capacity, communication concentrated at move-in, and responsibility spread across several offices. These are participants’ accounts. Document review and input from Student Services and online system staff are needed to establish institutional causes.
+The second is about weaknesses in communication and where they might come from. The evidence points to late processing, wrong room capacity records, information given mostly at move-in and responsibility split between offices. These are what participants told us. To find the institutional causes, we would need to review documents and hear from Student Services and the online system staff.
 
 ## 10. Recommendations
 
-These combine suggestions from students and proctors with the gaps identified above.
+These draw on what students and proctors suggested, plus the gaps we noticed.
 
 1.  **Reconcile capacity:** Verify room and bed numbers in the online system before allocations are released.
 
