@@ -9,6 +9,24 @@
 
 ---
 
+## Group Members
+
+This research project was completed by **Group 3** as part of the *Research and Technical Writing* course at **Addis Ababa University**.
+
+| Name | Student ID |
+|------|------------|
+| Solomon Berhanu | UGR/3414/17 |
+| Surra Bulto | UGR/0185/17 |
+| Tesnim Mohammedamin | UGR/6367/17 |
+| Tobias Abnet | UGR/9274/17 |
+| Saron Alemu | UGR/7220/17 |
+
+The project was carried out collaboratively, with members contributing to the planning, literature review, research instrument development, data collection, interview preparation, questionnaire administration, data analysis, report writing, repository organization, and presentation of the research findings. Individual responsibilities are documented in the project's contribution statement submitted alongside the final report.
+
+---
+
+---
+
 # 1. Project Overview
 
 This repository contains the research materials, instruments, data, analysis, and final outputs for Group 3's research project titled:
